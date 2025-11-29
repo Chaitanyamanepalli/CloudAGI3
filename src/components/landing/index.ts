@@ -1,0 +1,14 @@
+export { default as Header } from './Header';
+export { default as Hero } from './Hero';
+export { default as ParticleBackground } from './ParticleBackground';
+export { default as Problem } from './Problem';
+export { default as Approach } from './Approach';
+export { default as Services } from './Services';
+export { default as UseCases } from './UseCases';
+export { default as Process } from './Process';
+export { default as Timeline } from './Timeline';
+export { default as Stats } from './Stats';
+export { default as Testimonials } from './Testimonials';
+export { default as TechStack } from './TechStack';
+export { default as ContactCTA } from './ContactCTA';
+export { default as Footer } from './Footer';
